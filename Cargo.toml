@@ -81,6 +81,7 @@ rstest = "0.21.0"
 pretty_assertions = "1.4"
 
 [target.'cfg(unix)'.dev-dependencies]
+git2 = { version = "0.20.0", default-features = false, features = [] }
 libc = "0.2"
 
 [profile.test]
